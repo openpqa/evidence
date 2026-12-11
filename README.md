@@ -1,12 +1,12 @@
 # OpenPQA evidence
 
-Copies of the documents behind statements on [openpqa.org](https://openpqa.org/) that the site does not link directly.
+Supporting and provenance material for the OpenPQA manifesto: copies of the documents behind statements on [openpqa.org](https://openpqa.org/) that the site does not link directly.
 
 The site describes a pattern across an industry and names no maker of hardware. Where a statement rests on a maker’s own document, the site marks it with an asterisk and gives a number. This repository holds that document under the same number, so that a reader can check the statement in one click.
 
 The manifesto is revised, and its evidence with it. Each revision of the manifesto has its own folder here, complete in itself, with the number the manifesto prints in its title block:
 
-- [manifesto/revision-2](manifesto/revision-2/): revision 2, 11 December 2026. [Ledger](manifesto/revision-2/LEDGER.md).
+- [manifesto/revision-2](manifesto/revision-2/): revision 2, launched 11 December 2026. [Ledger](manifesto/revision-2/LEDGER.md).
 
 A folder is not changed once its revision is published. A later revision gets a new folder, so what any past revision rested on stays readable. Each ledger lists every document, what it is, the date it carries, the date we fetched it, and its checksum.
 
