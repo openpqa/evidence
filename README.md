@@ -15,7 +15,7 @@ A folder is not changed once its revision is published. A later revision gets a 
 - Each file is a copy of a document that its owner published at a public address. We fetched it without a login, a registration or a payment.
 - Copyright in every document stays with its owner. We claim none. The copies are kept as a dated record of what we read, so that our statements can be checked, and for no other use.
 - Files are stored unchanged and named by number. Our own text here names no maker, so that these copies do not compete in search results with the owners’ own. The owner’s copy is the authoritative one, and each document says whose it is.
-- If you own a document here and want it removed, write to admin@openpqa.org. We will remove it from every revision and leave its ledger lines in place, marked as removed.
+- If you own a document here and want it removed, write to contact@openpqa.org. We will remove it from every revision and leave its ledger lines in place, marked as removed.
 
 The rules we follow for adding a document are in [PUBLISHING.md](PUBLISHING.md).
 
@@ -37,4 +37,4 @@ The checksum list existed at the time two independent authorities say it did:
 
 To verify a timestamp fully, add the authority’s root certificate: `openssl ts -verify -data SHA256SUMS -in SHA256SUMS.digicert.tsr -CAfile <root>`.
 
-The signing key is an elliptic-curve key, because that is what common tools verify today. The dates do not depend on it: they rest on the timestamps.
+`admin@openpqa.org` in those commands is the name the key signs under, not the address to write to. The signing key is an elliptic-curve key, because that is what common tools verify today. The dates do not depend on it: they rest on the timestamps.
