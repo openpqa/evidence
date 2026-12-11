@@ -1,0 +1,525 @@
+<!DOCTYPE HTML> <html lang="en"> <head> <meta charset="UTF-8"/> <title>ST33KTPM: New generation of STAFE-TPM family for Consumer and Industrial systems - STMicroelectronics</title> <meta name="description" content="ST33KTPM is the latest addition to the STSAFE-TPM family, a widely used and standardized Trusted Platform Module that serves as a cornerstone of security for PCs and servers. ST33KTPM is available in three products with different interfaces and lifetimes to support all ecosystem requirements (Consumer and Industrial)"/> <meta name="template" content="crew---main-campaign-standard-template"/> <meta name="robots" content="index, follow"/> <meta name="viewport" content="width=device-width, initial-scale=1"/> <script src="/etc.clientlibs/clientlibs/granite/jquery.min.3e24d4d067ac58228b5004abb50344ef.js"></script> <script src="/etc.clientlibs/clientlibs/granite/utils.min.899004cc02c33efc1f6694b1aee587fd.js"></script> <script src="/etc.clientlibs/clientlibs/granite/jquery/granite.min.011c0fc0d0cf131bdff879743a353002.js"></script> <script src="/etc.clientlibs/foundation/clientlibs/jquery.min.dd9b395c741ce2784096e26619e14910.js"></script> <script src="/etc/clientlibs/st-site/libs/dataTables.min.15d1ef4b86c76cc17db7bad9da5bb0ea.js"></script> <!-- OneTrust Cookies Consent Notice start --> <script src="/etc/clientlibs/st-site/js/custom-event-polyfill.js"></script> <script src="/etc/clientlibs/st-site/js/url-search-params-polyfill.js"></script> <script type="text/javascript" src="/astatic/onetrust/st/OneTrust.min.js"></script> <!-- OneTrust Cookies Consent Notice end --> <meta charset="utf-8"/> <meta http-equiv="X-UA-Compatible" content="IE=edge"/> <meta http-equiv="Cache-Control" content="no-transform"/> <meta http-equiv="Cache-Control" content="no-siteapp"/> <meta name="applicable-device" content="pc,mobile"/> <meta name="viewport" content="width=device-width, initial-scale=1"/> <meta property="og:title" content="ST33KTPM: New generation of STAFE-TPM family for Consumer and Industrial systems"/> <meta property="og:site_name" content="STMicroelectronics"/> <meta property="og:description" content="ST33KTPM is the latest addition to the STSAFE-TPM family, a widely used and standardized Trusted Platform Module that serves as a cornerstone of security for PCs and servers. ST33KTPM is available in three products with different interfaces and lifetimes to support all ecosystem requirements (Consumer and Industrial)"/> <!--<meta property="og:url" content=""/>--> <meta property="og:type" content="website"/> <!--<meta property="og:image" content=""/>--> <meta name="twitter:title" content="ST33KTPM: New generation of STAFE-TPM family for Consumer and Industrial systems"/> <meta name="twitter:description" content="ST33KTPM is the latest addition to the STSAFE-TPM family, a widely used and standardized Trusted Platform Module that serves as a cornerstone of security for PCs and servers. ST33KTPM is available in three products with different interfaces and lifetimes to support all ecosystem requirements (Consumer and Industrial)"/> <!--<meta name="twitter:image:src" content=""/>--> <meta name="twitter:card" content="summary_large_image"/> <meta name="twitter:site" content="@ST_World"/> <meta name="twitter:creator" content="@ST_World"/> <meta property="og:image:type" content="image/png"/> <meta property="og:image:width" content="750"/> <meta property="og:image:height" content="560"/> <script type="text/javascript">
+    // (function () {
+//     var didInit = false;
+//
+//     function initMunchkin() {
+//         var dtmCookiesEnabled = typeof OnetrustActiveGroups !== "undefined" && OnetrustActiveGroups.indexOf(",2,") >= 0 && OnetrustActiveGroups.indexOf(",4,") >= 0;
+//         if (didInit === false && (!window.isEuropeGdpr || dtmCookiesEnabled)) {
+//             didInit = true;
+//             Munchkin.init('856-PVP-715');
+//             if (typeof $ !== 'undefined' && $.fn) {
+//                 $(document).data('isMunchkinInitialized', true).trigger('munchkinInitialized');
+//             }
+//         }
+//     }
+//
+//     var s = document.createElement('script');
+//     s.type = 'text/javascript';
+//     s.async = true;
+//     s.src = '//munchkin.marketo.net/munchkin.js';
+//     s.onreadystatechange = function () {
+//         if (this.readyState == 'complete' || this.readyState == 'loaded') {
+//             initMunchkin();
+//         }
+//     };
+//     s.onload = initMunchkin;
+//     document.getElementsByTagName('head')[0].appendChild(s);
+// })();
+</script> <script defer src="https://www.st.com/astatic/wv/web-vitals.es5.umd.min.js"></script> <script>
+    // Function to set indicator value based on the token.
+    function setIndicator({
+                              name: t,
+                              delta: e
+                          }) {
+        var a = "CLS" == t ? "cls" : "FID" == t ? "fid" : "LCP" == t ? "lcp" : null;
+        null != a && typeof RProfiler !== 'undefined' && RProfiler &&
+        RProfiler.addInfo("indicator", a, parseFloat(parseFloat(e).toFixed(2)))
+    }
+
+    // Set Web Vital metrics on DOMContentLoaded event.
+    addEventListener("DOMContentLoaded", (function () {
+        webVitals.getCLS(setIndicator);
+        webVitals.getFID(setIndicator);
+        webVitals.getLCP(setIndicator)
+
+    }))
+</script> <script src="/etc/clientlibs/originalAppendChildForCaptcha.min.ff7f25b65421f7a6a388d1c1a2b078c2.js"></script> <script src="/etc.clientlibs/foundation/clientlibs/shared.min.5bb9fccfb85f4e741d04d8fc44341a28.js"></script> <script src="/etc/clientlibs/st-site-cx/components/st-app-head-utils.min.5504b25c1ff62db133b9b96def2ef7b8.js"></script> <link rel="stylesheet" href="/etc/clientlibs/st-site-cx/components/info-modal.min.93e6245783d2b491c629fed7b2b6b1b6.css" type="text/css"> <script src="/etc/clientlibs/modernizr.min.0f6542a649b0362c1b05d1a65003f321.js"></script> <script src="/etc/clientlibs/st-site-cx/components/st-app-head.min.a0b96170ccab2381c03f4548b6783296.js"></script> <link rel="stylesheet" href="/etc/clientlibs/st-search-cx/bookmarks.min.7022ac2d1d228a45efe1a97c1f68f298.css" type="text/css"> <link rel="stylesheet" href="/etc/designs/st-search-cx/search.min.721107fd235b8929aa6d3078bbc38e01.css" type="text/css"> <script src="/etc/clientlibs/st-search-cx/stangularjs.min.901dd2b30b4f1cf4319a2be2b8f56dd4.js"></script> <script src="/etc/clientlibs/st-search-cx/bookmarks.min.7d3207878d9b2acff30de5c3ee67bd4b.js"></script> <script src="/etc/clientlibs/st-search-cx/searchHistory.min.77ac21fb730198f9083d46907ae085e2.js"></script> <script src="/etc/designs/st-search-cx/search.min.446389ae6cfe152dcc0cc3a39c908e18.js"></script> <script src="/etc/clientlibs/st-search-cx/stcrossreference.min.006481f35d19cdb0005371df636d93b4.js"></script> <script defer src="/etc/clientlibs/st-site-cx.min.4a1316b818a27a76f9a792a92e3bbe54.js"></script> <script defer src="/etc/clientlibs/st-site-cx/components/save-to-my-st.min.5d4793afe335dbf6f8150fa792d796c4.js"></script> <script defer src="/etc/clientlibs/st-site/components/cookiePanel.min.0fb1f0055acdfdc67ecbf4ded2851230.js"></script> <script defer src="/etc/clientlibs/st-site-cx/components/info-modal.min.0f48d4f814ba26ba7a0d82f4aa066dc9.js"></script> <link media="print" rel="stylesheet" href="/etc/clientlibs/st-site-cx/components/font-awesome.min.8a37ccc4bf46e2fd1b2c0efc9ce5c50d.css" type="text/css"> <script src="/etc/clientlibs/st-site-cx/components/st-browser-update.min.af31bfce7c1462bb7a95fb33f365d17c.js"></script> <script src="/etc/clientlibs/st-crew-header-footer.min.f6a8ddc83783655a1e5f766d6c6993de.js"></script> <link rel="stylesheet" href="/etc/clientlibs/st-crew-header-footer.min.c77b6545f46d8235754d4e5c0300d62b.css" type="text/css"> <link rel="stylesheet" href="/etc/clientlibs/st-crew.min.5f656be71d1f8ed511370bd0611fb4fd.css" type="text/css"> <link rel="stylesheet" href="/etc.clientlibs/st-site-cx/components/touch-ui/pages/touch-ui-video-landing-page/sub_header_style.min.4a52bbeb70183298495971ff341f86af.css" type="text/css"> <link rel="stylesheet" href="/etc.clientlibs/st-site-cx/components/touch-ui/pages/touch-ui-static-page/sub_header_style.min.292ed2abc3e3189d734647be4d09c2b7.css" type="text/css"> <link rel="stylesheet" href="/etc.clientlibs/st-site-cx/components/apps/st-site-cx/components/touch-ui/pages/touch-ui-video-landing-page/sub_header_style.min.4a52bbeb70183298495971ff341f86af.css" type="text/css"> <script src="/etc.clientlibs/st-site-cx/components/touch-ui/pages/touch-ui-video-landing-page/sub_header_style.min.d7b2b9ce9d8a6730df1ce4e5e62173a3.js"></script> <script src="/etc.clientlibs/st-site-cx/components/touch-ui/pages/touch-ui-static-page/sub_header_style.min.d7b2b9ce9d8a6730df1ce4e5e62173a3.js"></script> <script src="/etc.clientlibs/st-site-cx/components/apps/st-site-cx/components/touch-ui/pages/touch-ui-video-landing-page/sub_header_style.min.d7b2b9ce9d8a6730df1ce4e5e62173a3.js"></script> <script>// /* production setting */
+// var dtmIsChinesePublish = window.isChinesePublish && window.isChinesePublish === 'true';
+// var dtmURL = dtmIsChinesePublish ? "https://www.st.com/astatic/launch/a86419113799/01b0e221c0d2/launch-2a820308696f.min.js"
+//     : "//assets.adobedtm.com/a86419113799/01b0e221c0d2/launch-2a820308696f.min.js";
+//
+// var dtmCookiesEnabled = typeof OnetrustActiveGroups !== "undefined" && OnetrustActiveGroups.indexOf(",2,") >= 0 && OnetrustActiveGroups.indexOf(",4,") >= 0;
+//
+// /* if Performance Cookies and Tracking Cookies (group 2 and 4) are enabled, load DTM */
+// if (dtmIsChinesePublish || dtmCookiesEnabled || !window.isEuropeGdpr) {
+//     var dtmScript = document.createElement('script');
+//     dtmScript.src = dtmURL;
+//     document.write(dtmScript.outerHTML);
+//     console.log("Launch loading");
+// }
+</script> <link rel="stylesheet" href="/etc/clientlibs/st-crew-stdtempl.min.d41d8cd98f00b204e9800998ecf8427e.css" type="text/css"> <link rel="icon" type="image/png" sizes="32x32" href="/etc/clientlibs/st-site/media/app/images/favicon-32.png"/> <link rel="icon" type="image/png" sizes="16x16" href="/etc/clientlibs/st-site/media/app/images/favicon-16.png"/> <link rel="shortcut icon" type="image/png" href="/etc/clientlibs/st-site/media/app/images/favicon.ico"/> <link rel="canonical" href="https://www.st.com/content/st_com/en/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html"/> <link rel="alternate" hreflang="en" href="https://www.st.com/content/st_com/en/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html"/> <link rel="alternate" hreflang="zh-Hans" href="https://www.st.com.cn/content/st_com/zh/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html"/> <link rel="alternate" hreflang="ja" href="https://www.st.com/content/st_com/ja/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html"/> <link rel="alternate" hreflang="x-default" href="https://www.st.com/content/st_com/en/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html"/> <script src="/etc/clientlibs/st-site-cx/js/st-utils.js"></script> <script type="text/javascript">
+    var referrer = document.referrer;
+
+    if (document.cookie.indexOf('OptanonAlertBoxClosed') === -1) {
+        localStorage.setItem('st-referrer', referrer);
+    } else {
+        referrer = localStorage.getItem('st-referrer') || referrer;
+        localStorage.removeItem('st-referrer');
+    }
+
+    window.digitalData = {"page":{"pageInfo":{"breadCrumbs":"campaigns:st33ktpm-new-tpm-for-consumer-and-industrial-z26","pageShortName":"campaigns:st33ktpm-new-tpm-for-consumer-and-industrial-z26","pageName":"campaigns:st33ktpm-new-tpm-for-consumer-and-industrial-z26","destinationURL":"https://www.st.com/content/st_com/en/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html","isIframe":false,"contentIframe":false,"hierarchie1":"campaigns:st33ktpm-new-tpm-for-consumer-and-industrial-z26","hierarchie2":"","sysEnv":"desktop","pageID":"www.st.com:content:st_com_cx:en:campaigns:st33ktpm-new-tpm-for-consumer-and-industrial-z26","server":"www.st.com","urlShortcut":""},"category":{"primaryCategory":"STMicroelectronics Home","type":"","version":"2025-7-24"},"attributes":{"version":"4.63.0","language":"en"},"components":{}},"product":[{"productInfo":{"tree":{}}}],"application":[{"applicationInfo":{"level0":"","level1":"","level2":"","level3":"","level4":""}}],"user":[{"profile":[{"profileInfo":{},"attributes":{"loggedIn":false}}]}],"pageInstanceID":"01:crx3tar-nofds:prod:s7connect:ams:publish:ca:65:campaigns:st33ktpm-new-tpm-for-consumer-and-industrial-z26","language":"en"};
+    window.digitalData.isMunchkinTrackingEnabled = true;
+    window.digitalData.page.pageInfo.referringURL = referrer;
+    window.digitalData.page.pageInfo.originalURL  = document.location.href;
+    window.digitalData.page.pageInfo.titleEn = "ST33KTPM: New generation of STAFE-TPM family for Consumer and Industrial systems";
+    window.productHierarchy = "".split('-');
+
+    if (window.digitalData.page.pageInfo.breadCrumbs.startsWith("products:") ) {
+        //evar13
+        var checkSTFED = setInterval(function() {
+          const menuTree = window.STFED && window.STFED.menuTree;
+          if (menuTree) {
+            var evar13 = STUtils.getEvar13FromMenu();
+            if(evar13){
+              window.digitalData.page.category.type = evar13;
+            }
+            clearInterval(checkSTFED);
+          }
+        }, 300);
+
+        //evar43
+        var evar43 = STUtils.getPrimaryCategoryFromPrmis();
+        if(evar43){
+          window.digitalData.page.category.primaryCategory = evar43;
+        }
+    }
+
+    if (window.digitalData.page.category.error) {
+    	window.digitalData.page.category.error += document.location.href;
+    	var s_errorType = window.digitalData.page.pageInfo.statusCode;
+    	var s_originURL = document.location.href;
+    }
+    if(window.digitalData.page.pageInfo.pageName=="error:404"){
+    	window.digitalData.page.pageInfo.destinationURL  = document.location.href;
+    	window.digitalData.page.category.error = "404 Error Page:" + document.location.href;
+    	window.digitalData.page.category.type = "404 Error Page";
+    	window.digitalData.page.category.primaryCategory = "D=c16";
+    	var s_errorType = "404";
+    	var s_originURL = document.location.href;
+    }
+
+    window.isChinesePublish = 'false';
+
+    const search = localStorage.getItem('EdgeAISearch');
+    const filters = localStorage.getItem('EdgeAIFilter');
+
+    if(search || filters) {
+    	window.digitalData.edgeAI= {};
+    	if(search) {
+    		window.digitalData.edgeAI.search = search;
+    		localStorage.removeItem('EdgeAISearch')
+    	}
+    	if(filters) {
+    		window.digitalData.edgeAI.filters = filters;
+    		localStorage.removeItem('EdgeAIFilter')
+    	}
+    }
+  </script> <!-- Property used to identify type of template used --> <meta name="stdTemplateType" content="main-campaign-std-template"/> <script>
+        if (window.digitalData && window.location.href.includes('/customer-success-stories')) {
+                window.digitalData.page.category.type = 'About'; //V13
+                window.digitalData.page.category.primaryCategory = 'Customer Success Stories'; //V43
+        }
+    </script> 
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("True"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="VQ4BN-JKJ9P-N5ULX-3L5VG-3UADM",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"VQ4BN-JKJ9P-N5ULX-3L5VG-3UADM";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="cjqqtkixguf2s2rkhfzq-f-be69ce78f-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1192461","ak.ai":parseInt("681189",10),"ak.ol":"0","ak.cr":1,"ak.ipv":4,"ak.proto":"h2","ak.rid":"27e53cce","ak.r":48873,"ak.a2":n,"ak.m":"b","ak.n":"essl","ak.cport":49470,"ak.gh":"23.50.129.164","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1781152115","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==ypuE0wtuZwladFv/KYEa2DPSeGacl75nT7YMTRB/AJglP+tSikMv/DDM6ikgyTACZ0vv173QNtjJNuCAiEdflR9pwUz64jeEaoEiMe9IHDcAkcSafg4sQzVi8Eplto9/2QbATHRqBi/QlJL21szntPEq6HXFjxFbsLr2tnYhvSdS4oNrihbhrEYRom00Jwgn2o/mRBOtJSML6q3YQl0BhW+AunT2K9Mzhpb2qti96IGSD+2oxAAw2xpy+XGGPU3UZVEy2ElXELTOhsvFmbR3eOmjlF8UdLVSZbdQMNcAhelU/gLWs6xcoUPIcbVX8wtFKMoz61Tg91kQ6VG6fMBRS6Cqc8EU4vtSKiqSzu74qYU5t68mKJciE5752VgTtRxtMPMbEgM0sTBvHDNMel9KKc2C56OZkjtT6a32oQgKYnM=","ak.pv":"185","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head> <body id="st-site" class="stdtempl-static-page crew-static-page touch-ui-static-page page basicpage cxv1"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/clientlibs/touch-ui-libs/touch-ui-commons.min.5e863a4f0f677ed6c3d1ed8443021825.css" type="text/css"> <script src="/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.min.c8339545b501e3db3abc37c9a4cc2d6e.js"></script> <script src="/etc.clientlibs/st-crew/clientlibs/touch-ui-libs/touch-ui-commons.min.7a30bcbd3ec9a8c238541adf0cce81ed.js"></script> <script>
+    var pageCategory = '';
+    var pageSubCategory = '';
+    window.RProfileCategoryLoaded = false;
+    var loadRProfileInfo = function(){
+        if(typeof RProfiler !== "undefined" && !window.RProfileCategoryLoaded){
+            window.RProfileCategoryLoaded = true;
+            RProfiler.addInfo('pageGroup', mPulseVars.category.replace(/ /g,'').toLowerCase());
+            RProfiler.addInfo('tracepoint', 'subcat', mPulseVars.subCategory);
+            console.debug('RProfiler params loaded');
+        }
+    }
+    if (pageCategory) {
+        var mPulseVars = {'category' : pageCategory, 'subCategory' : pageSubCategory };
+
+        var hashFromLocation = window.location.hash;
+        var hashName = hashFromLocation.substr(hashFromLocation.indexOf('#')+1);
+        var pathName = window.location.pathname.substr(window.location.pathname.lastIndexOf('/')+1);
+        var pageName = '';
+
+        if ( hashName !== '' ) {
+            pageName = hashName.replaceAll('-', ' ');
+        } else if ( pathName !== '' && ('products.html' === pathName || 'documentation.html' === pathName)){
+            pageName = pathName.replace('.html', '');
+        }
+
+        if ( "Product Category" == pageCategory && pageName !=='' ) {
+            mPulseVars = {'category' : pageCategory, 'subCategory' : pageSubCategory, 'section' : pageName };
+        }
+
+        $( window ).load(function() {
+            loadRProfileInfo();
+        });
+        addEventListener('GlimpseLoaded', function (e) {
+            loadRProfileInfo();
+        }, false);
+    }
+</script> <script type='text/javascript'>
+    var getUrlParameter = function (urlParameter) {
+        var sPageURL = decodeURIComponent(window.location.search.substring(1)), sURLVariables = sPageURL.split('&'),
+            sParameterName, i;
+        for (i = 0; i < sURLVariables.length; i++) {
+            sParameterName = sURLVariables[i].split('=');
+            if (sParameterName[0] === urlParameter) {
+                return sParameterName[1] === undefined ? true : sParameterName[1];
+            }
+        }
+    };
+    if (getUrlParameter('gclid') && (typeof isChinesePublish == 'undefined' || isChinesePublish !== 'true')) {
+        var script = document.createElement('script');
+        script.async = true;
+        script.type = 'text/javascript';
+        script.src = 'https://www.clickcease.com/monitor/stat.js';
+        var elem = document.head;
+        elem.appendChild(script);
+    }
+</script> <ul id="languagemenu__static" hidden="hidden"> <li class="st-header-menu__submenu-item"> <a class="st-header-menu__link" x-cq-linkchecker="skip" href="https://www.st.com/content/st_com/ja/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html"> 日本語 </a> </li> <li class="st-header-menu__submenu-item"> <a class="st-header-menu__link" x-cq-linkchecker="skip" href="https://www.st.com.cn/content/st_com/zh/campaigns/st33ktpm-new-tpm-for-consumer-and-industrial-z26.html"> 中文 </a> </li> <li class="st-header-menu__submenu-item"> <span class="st-header-menu__link st-header-menu__link--disabled" x-cq-linkchecker="skip"> English <svg class="st-svg st-svg--arrow-top" aria-hidden="true"><use xlink:href="#icon-arrow-right"></use></svg> </span> </li> </ul> <script async>
+    {
+        const relative = "/etc/clientlibs/st-site-cx/media/app/images/svg" +
+            "/symbol/svg/sprite.symbol.svg";
+
+        fetch(relative)
+            .then(res => res.text())
+            .then(xml => {
+
+                const parser = new DOMParser();
+                const deserialized = parser
+                    .parseFromString(xml, "application/xml");
+                
+                document
+                    .querySelector("body")
+                    .appendChild(deserialized.querySelector("svg"));
+            })
+            .catch(err => {
+                console.error(
+                    `failed to fetch sprites from path: ${relative}\n`,
+                    "error: ",
+                    err
+                );
+            });
+    }
+</script> <div class="off-canvas-wrap" data-offcanvas> <div class="inner-wrap"> <div style="display: none"> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"> <svg id="youtube-fill" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#ehw4typ68a)"> <path d="M32.315 9.747C33 12.42 33 18 33 18s0 5.58-.685 8.253c-.381 1.477-1.496 2.64-2.907 3.033C26.843 30 18 30 18 30s-8.84 0-11.407-.714c-1.418-.399-2.531-1.56-2.907-3.033C3 23.58 3 18 3 18s0-5.58.686-8.253c.38-1.477 1.495-2.64 2.907-3.033C9.16 6 18 6 18 6s8.844 0 11.407.714c1.418.399 2.531 1.56 2.908 3.033zM15 23.25 24 18l-9-5.25v10.5z" fill="#767C84"/> </g> <defs> <clipPath> <path fill="#fff" d="M0 0h36v36H0z"/> </clipPath> </defs> </svg> <svg id="profile-2" xmlns="http://www.w3.org/2000/svg" width="23.713" height="28.854" viewBox="0 0 23.713 28.854"> <g data-name="Profile 2" transform="translate(-22.911 -17.036)" fill="none"> <path d="M29.057,26.206a30.64,30.64,0,0,0,1.91,4.2c.474.71,1.146,1.91,3.82,1.91s3.346-1.2,3.82-1.91a30.579,30.579,0,0,0,1.91-4.2.764.764,0,0,0,.764-.764V23.914a.764.764,0,0,0-.764-.765V22c0-2.674-1.513-4.967-5.731-4.967S29.056,19.329,29.056,22v1.146a.792.792,0,0,0-.765.765v1.528A.765.765,0,0,0,29.057,26.206ZM46.612,40.73c-.009-.561-.019-1.137-.029-1.232-.454-4.162-3.486-6.269-7.6-7.029C38.3,33.228,37.139,34,34.788,34s-3.516-.773-4.2-1.534c-4.136.754-7.183,2.862-7.639,7.035-.015.141-.029,1.33-.041,1.971l.007-.008-.007.582A18.982,18.982,0,0,0,34.768,45.89a19.355,19.355,0,0,0,11.856-3.848V40.73h-.012Z" stroke="none"/> <path d="M 34.78720092773438 19.03600311279297 C 33.02438354492188 19.03600311279297 32.16789245605469 19.52252197265625 31.75979995727539 19.93066024780273 C 31.29302215576172 20.39750289916992 31.05634307861328 21.09463119506836 31.05634307861328 22.00270080566406 L 31.05634307861328 25.14896011352539 L 30.79647064208984 25.14896011352539 L 30.92936325073242 25.50324249267578 C 31.37182998657227 26.68281173706055 32.19240188598633 28.64046096801758 32.63085174560547 29.29877090454102 C 32.65287017822266 29.33180236816406 32.67529296875 29.36579132080078 32.6982536315918 29.4006233215332 C 32.89388275146484 29.69738006591797 33.01436996459961 29.87165069580078 33.21550369262695 30.00251007080078 C 33.53336334228516 30.20932006835938 34.07685089111328 30.31863021850586 34.78719329833984 30.31863021850586 C 35.4973030090332 30.31863021850586 36.04063034057617 30.20938110351562 36.35843276977539 30.00270080566406 C 36.5595817565918 29.87189102172852 36.68015289306641 29.69761276245117 36.87594223022461 29.40084075927734 C 36.89912033081055 29.36569213867188 36.92176055908203 29.33139038085938 36.94351196289062 29.29880142211914 C 37.38131332397461 28.6421012878418 38.20233917236328 26.68386077880859 38.64542388916016 25.50333023071289 L 38.77832794189453 25.14896011352539 L 38.51805114746094 25.14896011352539 L 38.51805114746094 22.00270080566406 C 38.51805114746094 21.09202194213867 38.28275299072266 20.39443969726562 37.81867980957031 19.9293327331543 C 37.08198165893555 19.19098281860352 35.76352310180664 19.03600311279297 34.78720092773438 19.03600311279297 M 30.01268005371094 34.63272857666016 C 28.62539291381836 34.98481750488281 27.51102447509766 35.51604461669922 26.69149017333984 36.2171630859375 C 25.68412399291992 37.07898712158203 25.11251068115234 38.210205078125 24.94490051269531 39.67349624633789 C 24.94294357299805 39.71976470947266 24.94084167480469 39.79559707641602 24.93869018554688 39.88962554931641 L 24.92411422729492 41.03007507324219 C 27.72939682006836 42.92892074584961 31.03556823730469 43.89040374755859 34.76750183105469 43.89040374755859 C 36.80039215087891 43.89040374755859 38.751220703125 43.58714294433594 40.56582260131836 42.98902893066406 C 42.00920486450195 42.51328277587891 43.37035369873047 41.84991455078125 44.62400054931641 41.01216125488281 L 44.62400054931641 40.76289367675781 L 44.61201095581055 40.76299285888672 C 44.60784530639648 40.50847625732422 44.59712982177734 39.85474014282227 44.58965301513672 39.67006301879883 C 44.42160797119141 38.21188354492188 43.85277557373047 37.08454132080078 42.85153961181641 36.22457885742188 C 42.03720855712891 35.52515029907227 40.92983627319336 34.9941520690918 39.55156326293945 34.64089965820312 C 38.32563781738281 35.55146026611328 36.75518417358398 35.99666213989258 34.78807067871094 35.99666213989258 C 32.81439971923828 35.99666213989258 31.24007415771484 35.54880905151367 30.01268005371094 34.63272857666016 M 34.78720092773438 17.03600311279297 C 39.00546264648438 17.03600311279297 40.51805114746094 19.32896041870117 40.51805114746094 22.00270080566406 L 40.51805114746094 23.14896011352539 C 40.93952941894531 23.14896011352539 41.28179168701172 23.4912223815918 41.28179168701172 23.91357040405273 L 41.28179168701172 25.44192123413086 C 41.28179168701172 25.8634033203125 40.93952941894531 26.20566177368164 40.51805114746094 26.20566177368164 C 40.51805114746094 26.20566177368164 39.37179183959961 29.26192092895508 38.60762023925781 30.4081916809082 C 38.13362121582031 31.11853218078613 37.4617919921875 32.31863403320312 34.78719329833984 32.31863403320312 C 32.11259078979492 32.31863403320312 31.44033050537109 31.11853218078613 30.96676254272461 30.4081916809082 C 30.20303344726562 29.26148223876953 29.05677032470703 26.20566177368164 29.05677032470703 26.20566177368164 C 28.63442230224609 26.20566177368164 28.29216003417969 25.8634033203125 28.29172134399414 25.44192123413086 L 28.29172134399414 23.91357040405273 C 28.29172134399414 23.4912223815918 28.67425155639648 23.14896011352539 29.05634307861328 23.14896011352539 L 29.05634307861328 22.00270080566406 C 29.05634307861328 19.32852172851562 30.58381271362305 17.03600311279297 34.78720092773438 17.03600311279297 Z M 30.59081268310547 32.46218109130859 C 31.27226257324219 33.22373199462891 32.42946243286133 33.99666213989258 34.78807067871094 33.99666213989258 C 37.13880157470703 33.99666213989258 38.29600143432617 33.22811126708984 38.97833251953125 32.46919250488281 C 43.09680938720703 33.22854232788086 46.1285514831543 35.33550262451172 46.58286285400391 39.49776077270508 C 46.59248352050781 39.59317016601562 46.60255432128906 40.16915130615234 46.61174011230469 40.73023986816406 L 46.61174011230469 40.72981262207031 L 46.62400054931641 40.72981262207031 L 46.62400054931641 42.04282379150391 C 43.37298202514648 44.501220703125 39.34160232543945 45.89040374755859 34.76750183105469 45.89040374755859 C 30.14264297485352 45.89040374755859 26.17646026611328 44.54936981201172 22.91100311279297 42.04282379150391 L 22.91844177246094 41.46072387695312 L 22.91100311279297 41.46858978271484 C 22.92325210571289 40.82741165161133 22.93682098388672 39.63825225830078 22.95214080810547 39.49732208251953 C 23.40732192993164 35.32368087768555 26.45526123046875 33.21629333496094 30.59081268310547 32.46218109130859 Z" stroke="none" fill="#03234b"/> </g> </svg> <svg id="arrow-down-s-line" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#xd95ly5uwa)"> <path d="m12 13.172 4.95-4.95 1.415 1.414L12 16 5.637 9.636 7.05 8.222l4.95 4.95z" fill="#0F182F"/> </g> <defs> <clipPath> <path fill="#fff" d="M0 0h24v24H0z"/> </clipPath> </defs> </svg> <svg id="arrow-right-line" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#tztdbj16ca)"> <path d="m16.172 11-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2h12.172z" fill="#03234B"/> </g> <defs> <clipPath> <path fill="#fff" d="M0 0h24v24H0z"/> </clipPath> </defs> </svg> <svg id="close-fill" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#3x578kreha)"> <path d="m12 10.586 4.95-4.95 1.415 1.414-4.95 4.95 4.95 4.95-1.414 1.414-4.95-4.95-4.95 4.95-1.414-1.414 4.95-4.95-4.95-4.95L7.05 5.636l4.95 4.95z" fill="#525A63"/> </g> <defs> <clipPath> <path fill="#fff" d="M0 0h24v24H0z"/> </clipPath> </defs> </svg> <svg id="customer-service-2-line" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#5qk5qkwpua)"> <path d="M14.954 6h.796a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-.796A6 6 0 0 1 9 17.25v-1.5a4.5 4.5 0 0 0 4.5-4.5v-4.5a4.5 4.5 0 1 0-9 0V12H2.25a1.5 1.5 0 0 1-1.5-1.5v-3A1.5 1.5 0 0 1 2.25 6h.796a6 6 0 0 1 11.908 0zM2.25 7.5v3H3v-3h-.75zM15 7.5v3h.75v-3H15zM5.82 11.84l.795-1.272A4.48 4.48 0 0 0 9 11.25a4.48 4.48 0 0 0 2.385-.683l.795 1.272A5.973 5.973 0 0 1 9 12.75a5.973 5.973 0 0 1-3.18-.911z" fill="#0F182F"/> </g> <defs> <clipPath> <path fill="#fff" d="M0 0h18v18H0z"/> </clipPath> </defs> </svg> <svg fill="none" height="36" id="facebook-fill" viewbox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#x0xhp43kha)"> <path d="M21 20.25h3.75l1.5-6H21v-3c0-1.545 0-3 3-3h2.25V3.21c-.489-.064-2.335-.21-4.285-.21C17.892 3 15 5.486 15 10.05v4.2h-4.5v6H15V33h6V20.25z" fill="#767C84"></path> </g> <defs> <clippath> <path d="M0 0h36v36H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="18" id="global-line" viewbox="0 0 18 18" width="18" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#ip9tn9jwua)"> <path d="M9 16.5a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15zm-1.718-1.75a13.424 13.424 0 0 1-1.262-5H3.047a6.006 6.006 0 0 0 4.236 5zm.24-5c.114 1.83.636 3.547 1.478 5.064a11.929 11.929 0 0 0 1.477-5.064H7.522zm7.431 0H11.98a13.424 13.424 0 0 1-1.263 5 6.006 6.006 0 0 0 4.236-5zM3.047 8.25H6.02c.094-1.733.523-3.43 1.263-5a6.006 6.006 0 0 0-4.237 5zm4.476 0h2.954A11.927 11.927 0 0 0 9 3.186 11.929 11.929 0 0 0 7.522 8.25h.001zm3.194-5a13.425 13.425 0 0 1 1.263 5h2.973a6.006 6.006 0 0 0-4.236-5z" fill="#03234B"></path> </g> <defs> <clippath> <path d="M0 0h18v18H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="36" id="instagram-fill" viewbox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#66132gnzga)"> <path d="M18 3c4.076 0 4.584.015 6.183.09 1.598.075 2.685.326 3.642.698.99.38 1.824.897 2.658 1.729a7.363 7.363 0 0 1 1.73 2.658c.37.955.622 2.044.697 3.642.07 1.599.09 2.107.09 6.183s-.015 4.584-.09 6.183c-.075 1.598-.327 2.685-.697 3.642a7.324 7.324 0 0 1-1.73 2.658 7.373 7.373 0 0 1-2.658 1.73c-.956.37-2.044.622-3.642.697-1.599.07-2.107.09-6.183.09-4.075 0-4.584-.015-6.183-.09-1.598-.075-2.685-.327-3.642-.697a7.335 7.335 0 0 1-2.658-1.73 7.356 7.356 0 0 1-1.73-2.658c-.371-.956-.622-2.044-.697-3.642C3.02 22.584 3 22.076 3 18c0-4.075.015-4.584.09-6.183.075-1.599.326-2.685.698-3.642a7.32 7.32 0 0 1 1.729-2.658 7.345 7.345 0 0 1 2.658-1.73c.957-.371 2.043-.622 3.642-.697C13.416 3.02 13.924 3 18 3zm0 7.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15zm9.75-.375a1.875 1.875 0 1 0-3.75 0 1.875 1.875 0 0 0 3.75 0zM18 13.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z" fill="#767C84"></path> </g> <defs> <clippath> <path d="M0 0h36v36H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="36" id="linkedin-fill" viewbox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#pssceecqba)"> <path d="M10.41 7.5a3 3 0 1 1-6-.003 3 3 0 0 1 6 .003zm.09 5.22h-6V31.5h6V12.72zm9.48 0h-5.97V31.5h5.91v-9.855c0-5.49 7.155-6 7.155 0V31.5H33V19.605c0-9.255-10.59-8.91-13.08-4.365l.06-2.52z" fill="#767C84"></path> </g> <defs> <clippath> <path d="M0 0h36v36H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="24" id="menu-fill" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#m3jpwcuk5a)"> <path d="M3 4h18v2H3V4zm0 7h18v2H3v-2zm0 7h18v2H3v-2z" fill="#03053D"></path> </g> <defs> <clippath> <path d="M0 0h24v24H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg height="28.854" viewbox="0 0 23.713 28.854" width="23.713" xmlns="http://www.w3.org/2000/svg"> <g data-name="Profile 2" fill="none" id="Profile_2" transform="translate(-22.911 -17.036)"> <path d="M29.057,26.206a30.64,30.64,0,0,0,1.91,4.2c.474.71,1.146,1.91,3.82,1.91s3.346-1.2,3.82-1.91a30.579,30.579,0,0,0,1.91-4.2.764.764,0,0,0,.764-.764V23.914a.764.764,0,0,0-.764-.765V22c0-2.674-1.513-4.967-5.731-4.967S29.056,19.329,29.056,22v1.146a.792.792,0,0,0-.765.765v1.528A.765.765,0,0,0,29.057,26.206ZM46.612,40.73c-.009-.561-.019-1.137-.029-1.232-.454-4.162-3.486-6.269-7.6-7.029C38.3,33.228,37.139,34,34.788,34s-3.516-.773-4.2-1.534c-4.136.754-7.183,2.862-7.639,7.035-.015.141-.029,1.33-.041,1.971l.007-.008-.007.582A18.982,18.982,0,0,0,34.768,45.89a19.355,19.355,0,0,0,11.856-3.848V40.73h-.012Z" stroke="none"></path> <path d="M 34.78720092773438 19.03600311279297 C 33.02438354492188 19.03600311279297 32.16789245605469 19.52252197265625 31.75979995727539 19.93066024780273 C 31.29302215576172 20.39750289916992 31.05634307861328 21.09463119506836 31.05634307861328 22.00270080566406 L 31.05634307861328 25.14896011352539 L 30.79647064208984 25.14896011352539 L 30.92936325073242 25.50324249267578 C 31.37182998657227 26.68281173706055 32.19240188598633 28.64046096801758 32.63085174560547 29.29877090454102 C 32.65287017822266 29.33180236816406 32.67529296875 29.36579132080078 32.6982536315918 29.4006233215332 C 32.89388275146484 29.69738006591797 33.01436996459961 29.87165069580078 33.21550369262695 30.00251007080078 C 33.53336334228516 30.20932006835938 34.07685089111328 30.31863021850586 34.78719329833984 30.31863021850586 C 35.4973030090332 30.31863021850586 36.04063034057617 30.20938110351562 36.35843276977539 30.00270080566406 C 36.5595817565918 29.87189102172852 36.68015289306641 29.69761276245117 36.87594223022461 29.40084075927734 C 36.89912033081055 29.36569213867188 36.92176055908203 29.33139038085938 36.94351196289062 29.29880142211914 C 37.38131332397461 28.6421012878418 38.20233917236328 26.68386077880859 38.64542388916016 25.50333023071289 L 38.77832794189453 25.14896011352539 L 38.51805114746094 25.14896011352539 L 38.51805114746094 22.00270080566406 C 38.51805114746094 21.09202194213867 38.28275299072266 20.39443969726562 37.81867980957031 19.9293327331543 C 37.08198165893555 19.19098281860352 35.76352310180664 19.03600311279297 34.78720092773438 19.03600311279297 M 30.01268005371094 34.63272857666016 C 28.62539291381836 34.98481750488281 27.51102447509766 35.51604461669922 26.69149017333984 36.2171630859375 C 25.68412399291992 37.07898712158203 25.11251068115234 38.210205078125 24.94490051269531 39.67349624633789 C 24.94294357299805 39.71976470947266 24.94084167480469 39.79559707641602 24.93869018554688 39.88962554931641 L 24.92411422729492 41.03007507324219 C 27.72939682006836 42.92892074584961 31.03556823730469 43.89040374755859 34.76750183105469 43.89040374755859 C 36.80039215087891 43.89040374755859 38.751220703125 43.58714294433594 40.56582260131836 42.98902893066406 C 42.00920486450195 42.51328277587891 43.37035369873047 41.84991455078125 44.62400054931641 41.01216125488281 L 44.62400054931641 40.76289367675781 L 44.61201095581055 40.76299285888672 C 44.60784530639648 40.50847625732422 44.59712982177734 39.85474014282227 44.58965301513672 39.67006301879883 C 44.42160797119141 38.21188354492188 43.85277557373047 37.08454132080078 42.85153961181641 36.22457885742188 C 42.03720855712891 35.52515029907227 40.92983627319336 34.9941520690918 39.55156326293945 34.64089965820312 C 38.32563781738281 35.55146026611328 36.75518417358398 35.99666213989258 34.78807067871094 35.99666213989258 C 32.81439971923828 35.99666213989258 31.24007415771484 35.54880905151367 30.01268005371094 34.63272857666016 M 34.78720092773438 17.03600311279297 C 39.00546264648438 17.03600311279297 40.51805114746094 19.32896041870117 40.51805114746094 22.00270080566406 L 40.51805114746094 23.14896011352539 C 40.93952941894531 23.14896011352539 41.28179168701172 23.4912223815918 41.28179168701172 23.91357040405273 L 41.28179168701172 25.44192123413086 C 41.28179168701172 25.8634033203125 40.93952941894531 26.20566177368164 40.51805114746094 26.20566177368164 C 40.51805114746094 26.20566177368164 39.37179183959961 29.26192092895508 38.60762023925781 30.4081916809082 C 38.13362121582031 31.11853218078613 37.4617919921875 32.31863403320312 34.78719329833984 32.31863403320312 C 32.11259078979492 32.31863403320312 31.44033050537109 31.11853218078613 30.96676254272461 30.4081916809082 C 30.20303344726562 29.26148223876953 29.05677032470703 26.20566177368164 29.05677032470703 26.20566177368164 C 28.63442230224609 26.20566177368164 28.29216003417969 25.8634033203125 28.29172134399414 25.44192123413086 L 28.29172134399414 23.91357040405273 C 28.29172134399414 23.4912223815918 28.67425155639648 23.14896011352539 29.05634307861328 23.14896011352539 L 29.05634307861328 22.00270080566406 C 29.05634307861328 19.32852172851562 30.58381271362305 17.03600311279297 34.78720092773438 17.03600311279297 Z M 30.59081268310547 32.46218109130859 C 31.27226257324219 33.22373199462891 32.42946243286133 33.99666213989258 34.78807067871094 33.99666213989258 C 37.13880157470703 33.99666213989258 38.29600143432617 33.22811126708984 38.97833251953125 32.46919250488281 C 43.09680938720703 33.22854232788086 46.1285514831543 35.33550262451172 46.58286285400391 39.49776077270508 C 46.59248352050781 39.59317016601562 46.60255432128906 40.16915130615234 46.61174011230469 40.73023986816406 L 46.61174011230469 40.72981262207031 L 46.62400054931641 40.72981262207031 L 46.62400054931641 42.04282379150391 C 43.37298202514648 44.501220703125 39.34160232543945 45.89040374755859 34.76750183105469 45.89040374755859 C 30.14264297485352 45.89040374755859 26.17646026611328 44.54936981201172 22.91100311279297 42.04282379150391 L 22.91844177246094 41.46072387695312 L 22.91100311279297 41.46858978271484 C 22.92325210571289 40.82741165161133 22.93682098388672 39.63825225830078 22.95214080810547 39.49732208251953 C 23.40732192993164 35.32368087768555 26.45526123046875 33.21629333496094 30.59081268310547 32.46218109130859 Z" fill="#03234b" stroke="none"></path> </g> </svg> <svg fill="none" height="24" id="search-eye-line" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#ds63r9nnka)"> <path d="m18.031 16.617 4.283 4.282-1.415 1.415-4.282-4.283A8.96 8.96 0 0 1 11 20c-4.968 0-9-4.032-9-9s4.032-9 9-9 9 4.032 9 9a8.96 8.96 0 0 1-1.969 5.617zm-2.006-.742A6.977 6.977 0 0 0 18 11c0-3.868-3.133-7-7-7-3.868 0-7 3.132-7 7 0 3.867 3.132 7 7 7a6.977 6.977 0 0 0 4.875-1.975l.15-.15zm-3.847-8.699a2 2 0 1 0 2.646 2.646 4 4 0 1 1-2.646-2.646z" fill="#525A63"></path> </g> <defs> <clippath> <path d="M0 0h24v24H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="30" id="search-line" viewbox="0 0 30 30" width="30" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#7ip610ifua)"> <path d="m22.539 20.771 5.353 5.353-1.768 1.768-5.353-5.353A11.2 11.2 0 0 1 13.75 25C7.54 25 2.5 19.96 2.5 13.75S7.54 2.5 13.75 2.5 25 7.54 25 13.75a11.2 11.2 0 0 1-2.461 7.021zm-2.508-.927A8.721 8.721 0 0 0 22.5 13.75 8.748 8.748 0 0 0 13.75 5 8.747 8.747 0 0 0 5 13.75a8.748 8.748 0 0 0 8.75 8.75 8.721 8.721 0 0 0 6.094-2.469l.187-.187z" fill="#0F182F"></path> </g> <defs> <clippath> <path d="M0 0h30v30H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="32" id="shopping-cart-2-line" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#8s524aoxra)"> <path d="M4 6.414.757 3.172l1.415-1.415L5.414 5h15.242a1 1 0 0 1 .958 1.287l-2.4 8a1 1 0 0 1-.958.713H6v2h11v2H5a1 1 0 0 1-1-1V6.414zM6 7v6h11.512l1.8-6H6zm-.5 16a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm12 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="#03234B"></path> </g> <defs> <clippath> <path d="M0 0h24v24H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="18" id="shopping-cart-line" viewbox="0 0 18 18" width="18" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#6yul9gvnpa)"> <path d="M3 12V3H1.5V1.5h2.25a.75.75 0 0 1 .75.75v9h9.329l1.5-6H6v-1.5h10.29a.75.75 0 0 1 .727.932l-1.874 7.5a.75.75 0 0 1-.728.568H3.75A.75.75 0 0 1 3 12zm1.5 5.25a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" fill="#03234B"></path> </g> <defs> <clippath> <path d="M0 0h18v18H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg id="Trolly" xmlns="http://www.w3.org/2000/svg" width="28.38" height="26.054" viewBox="0 0 28.38 26.054"> <g data-name="Group 12" transform="translate(0 0)"> <g data-name="Group 11"> <path data-name="Path 5" d="M11.248,5.171c3.346,0,6.692-.006,10.038.009a.547.547,0,0,0,.606-.465c.4-1.263.829-2.515,1.212-3.783A1.153,1.153,0,0,1,24.385,0c.943.028,1.888,0,2.832.012.734.01,1.18.415,1.162,1.021a1.022,1.022,0,0,1-1.134.988c-.606.015-1.215.026-1.82-.005-.437-.023-.628.138-.743.564C23.464,7.065,22.226,11.544,21,16.026c-.136.5-.243,1-.377,1.5-.21.78-.483.985-1.291.985H9.078c-1.641,0-3.283,0-4.923,0-.867,0-1.156-.229-1.371-1.074Q1.439,12.153.1,6.868c-.306-1.212.068-1.695,1.306-1.7q4.92,0,9.84,0Zm7.559,11.289.9-3.573h-4.39c-.084,1.206-.166,2.374-.249,3.573Zm-5.763-.014c.082-1.2.161-2.367.243-3.564H9.245c.09,1.217.177,2.384.264,3.564ZM20.253,10.8l.653-2.646H15.653c-.059.9-.116,1.761-.175,2.646ZM8.907,8.119c.069.942.133,1.8.2,2.675h4.338c.063-.89.124-1.751.189-2.675ZM7.213,12.863H3.674l.967,3.579H7.473c-.087-1.2-.171-2.352-.26-3.579ZM2.523,8.142c.227.913.443,1.777.663,2.659H7.091L6.879,8.142ZM9.879,22.8A3.274,3.274,0,1,1,6.593,19.51,3.293,3.293,0,0,1,9.879,22.8Zm-2.038,0a1.243,1.243,0,0,0-1.213-1.261,1.257,1.257,0,0,0-1.254,1.222,1.234,1.234,0,0,0,2.468.039Zm7.887-3.285a3.272,3.272,0,1,1-3.354,3.17A3.3,3.3,0,0,1,15.728,19.511Zm1.163,3.28a1.289,1.289,0,0,0-1.233-1.26,1.324,1.324,0,0,0-1.273,1.233,1.254,1.254,0,0,0,2.507.026Z" transform="translate(0 0)" fill="#03234b" fill-rule="evenodd"/> </g> </g> </svg> <svg id="twitter-fill" width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.07314 3L14.6558 18.9952L3 32H5.62325L15.8279 20.6141L24.073 32H33L20.7656 15.1051L31.6148 3H28.9915L19.5936 13.4862L12.0002 3H3.07314ZM6.93083 4.99569H11.0319L29.1417 30.004H25.0406L6.93083 4.99569Z" fill="#767C84"/></svg> <svg fill="none" height="32" id="user-line" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#h529kwhqba)"> <path d="M4 22a8 8 0 0 1 16 0h-2a6 6 0 1 0-12 0H4zm8-9c-3.315 0-6-2.685-6-6s2.685-6 6-6 6 2.685 6 6-2.685 6-6 6zm0-2c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" fill="#03234B"></path> </g> <defs> <clippath> <path d="M0 0h24v24H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg width="32" height="32" id="youtube-standard" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#ehw4typ68a)"> <path d="M32.315 9.747C33 12.42 33 18 33 18s0 5.58-.685 8.253c-.381 1.477-1.496 2.64-2.907 3.033C26.843 30 18 30 18 30s-8.84 0-11.407-.714c-1.418-.399-2.531-1.56-2.907-3.033C3 23.58 3 18 3 18s0-5.58.686-8.253c.38-1.477 1.495-2.64 2.907-3.033C9.16 6 18 6 18 6s8.844 0 11.407.714c1.418.399 2.531 1.56 2.908 3.033zM15 23.25 24 18l-9-5.25v10.5z" fill="#767C84"/> </g> <defs> <clipPath> <path fill="#fff" d="M0 0h36v36H0z"/> </clipPath> </defs> </svg> <svg fill="none" height="32" id="facebook-standard" viewbox="0 0 36 36" width="32" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#x0xhp43kha)"> <path d="M21 20.25h3.75l1.5-6H21v-3c0-1.545 0-3 3-3h2.25V3.21c-.489-.064-2.335-.21-4.285-.21C17.892 3 15 5.486 15 10.05v4.2h-4.5v6H15V33h6V20.25z" fill="#767C84"></path> </g> <defs> <clippath> <path d="M0 0h36v36H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="32" id="instagram-standard" viewbox="0 0 36 36" width="32" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#66132gnzga)"> <path d="M18 3c4.076 0 4.584.015 6.183.09 1.598.075 2.685.326 3.642.698.99.38 1.824.897 2.658 1.729a7.363 7.363 0 0 1 1.73 2.658c.37.955.622 2.044.697 3.642.07 1.599.09 2.107.09 6.183s-.015 4.584-.09 6.183c-.075 1.598-.327 2.685-.697 3.642a7.324 7.324 0 0 1-1.73 2.658 7.373 7.373 0 0 1-2.658 1.73c-.956.37-2.044.622-3.642.697-1.599.07-2.107.09-6.183.09-4.075 0-4.584-.015-6.183-.09-1.598-.075-2.685-.327-3.642-.697a7.335 7.335 0 0 1-2.658-1.73 7.356 7.356 0 0 1-1.73-2.658c-.371-.956-.622-2.044-.697-3.642C3.02 22.584 3 22.076 3 18c0-4.075.015-4.584.09-6.183.075-1.599.326-2.685.698-3.642a7.32 7.32 0 0 1 1.729-2.658 7.345 7.345 0 0 1 2.658-1.73c.957-.371 2.043-.622 3.642-.697C13.416 3.02 13.924 3 18 3zm0 7.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15zm9.75-.375a1.875 1.875 0 1 0-3.75 0 1.875 1.875 0 0 0 3.75 0zM18 13.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z" fill="#767C84"></path> </g> <defs> <clippath> <path d="M0 0h36v36H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg fill="none" height="32" id="linkedin-standard" viewbox="0 0 36 36" width="32" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#pssceecqba)"> <path d="M10.41 7.5a3 3 0 1 1-6-.003 3 3 0 0 1 6 .003zm.09 5.22h-6V31.5h6V12.72zm9.48 0h-5.97V31.5h5.91v-9.855c0-5.49 7.155-6 7.155 0V31.5H33V19.605c0-9.255-10.59-8.91-13.08-4.365l.06-2.52z" fill="#767C84"></path> </g> <defs> <clippath> <path d="M0 0h36v36H0z" fill="#fff"></path> </clippath> </defs> </svg> <svg width="30" height="30" id="twitter-standard" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.07314 3L14.6558 18.9952L3 32H5.62325L15.8279 20.6141L24.073 32H33L20.7656 15.1051L31.6148 3H28.9915L19.5936 13.4862L12.0002 3H3.07314ZM6.93083 4.99569H11.0319L29.1417 30.004H25.0406L6.93083 4.99569Z" fill="#767C84"/></svg> </svg> </div> <link rel="stylesheet" href="/etc/clientlibs/st-site-cx/components/header.min.498b09455f51bd01f5aed98dd4d0e45d.css" type="text/css"> <main id="content-main" class="js-st-micro stmicro cxv1 main-campaign-std-template"> <style>
+            body {
+                margin: 0;
+                overflow-x: clip;
+            }
+            .js-st-micro.stmicro.cxv1 .crew-container {
+                background-color: #f7f8fa;
+            }
+            .js-st-micro.stmicro.cxv1 .crew-container-v3 {
+                background-color: #fff;
+            }
+        </style> <div class="root crew-main_container crew-basic-container responsivegrid"> <div class="aem-Grid aem-Grid--12 aem-Grid--default--12 "> <div class="crew-container-v3 crew-basic-container responsivegrid aem-GridColumn aem-GridColumn--default--12"> <div class="aem-Grid aem-Grid--12 aem-Grid--default--12 "> <div class="hero-standard-template aem-GridColumn aem-GridColumn--default--12"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/paragraph-cta-standard-template/clientlib.min.c91d5c2d6ac48d384040f1b393728a09.css" type="text/css"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/hero-standard-template/clientlib.min.fde78da69d69525d85eb3e70fe94ff1f.css" type="text/css"> <script src="/etc.clientlibs/st-crew/components/editorial/hero-standard-template/clientlib.min.2d73fd8b01865cd631ed368091a20fdf.js"></script> <style>
+  .background-shadow {
+    box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, calc(40 / 100));
+  }
+</style> <div class="background desktop background-shadow" name="hero-banner-alternative" style="background-image: url(/content/dam/static-page/campaigns/st33ktpm/car-charger-desktop.jpg);"> <div class="background tablet background-shadow" style="background-image: url( /content/dam/static-page/campaigns/st33ktpm/car-charger-tablet.jpg);"> <div class="background mobile background-shadow" style="background-image: url( /content/dam/static-page/campaigns/st33ktpm/car-charger-mobile.jpg);"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/dialogs/language-switcher/language-switcher-clientlib.min.8ee81b53dcb1bce135e409963bbbb5b0.css" type="text/css"> <script src="/etc.clientlibs/st-crew/components/dialogs/language-switcher/language-switcher-clientlib.min.a10a85e0c593e73342decc4cb53678e2.js"></script> <div class="content"> <div class="hero-standard-template-logo-container"> <a href="/content/st_com/en.html" aria-label="STMicroelectronics home page"> <img class="logo" src="/content/dam/st-crew/st-logo-white.svg" alt=""/> </a> </div> <div class="crew-event-type-container"> <span class="crew-event-type">FIPS 140-3 certified TPM</span> </div> <h1>ST33KTPM: Trusted platform modules for consumer and industrial systems </h1> <p></p> <div class="display-button" id="hero-"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/clientlibs/pop-up-cta.min.5e2ab080d2f922526df9c0c431b75a59.css" type="text/css"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/dialogs/crew-video/crew-video-cta-clientlib.min.84d6ac7b9de8ee4fd355b2b3009d4756.css" type="text/css"> <script src="/etc.clientlibs/st-crew/clientlibs/pop-up-cta.min.c271391cdbc4570417d463d771e4fb8c.js"></script> <script src="/etc.clientlibs/st-crew/components/dialogs/crew-video/crew-video-cta-clientlib.min.e53c9987cdb5cbfc95cd78946a276317.js"></script> <a href="https://www.st.com/resource/en/flyer/flyer-st33ktpm.pdf" download class="cta yellow-group-button button-font " data-cta-type="downloadCTA" target="_blank" data-activitymap-text="Download flyer" aria-label="Download - Download flyer"> <span>Download flyer</span> </a> </div> </div> </div> </div> </div> </div> <div class="stdTempl-paragraph-images aem-GridColumn aem-GridColumn--default--12"> <style>
+    .paragraph-images-background {
+        background-image: url('/content/dam/static-page/campaigns/st33ktpm/st33ktpm-certified-desktop-simple.jpg');
+    }
+
+    @media(max-width: 640px){
+        .paragraph-images-background {
+            background-image: url('/content/dam/static-page/campaigns/st33ktpm/st33ktpm-certified-desktop-simple.jpg');
+        }
+    }
+    @media screen and (min-width: 641px) and (max-width: 1024px){
+        .paragraph-images-background {
+            background-image: url('/content/dam/static-page/campaigns/st33ktpm/st33ktpm-certified-tablet-simple.jpg');
+        }
+    }
+</style> <div class="paragraph-images-container paragraph-container-start paragraph-images-container--small-image" name="paragraph-+-images"> <div class="paragraph-images-content paragraph-item-gap reverse-position align-start"> <div class="paragraph-item-image right-position-item paragraph-image-small"> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)" srcset="/content/dam/static-page/campaigns/st33ktpm/st33ktpm-certified-tablet-simple.jpg"/> <img class="demos-image-cards-image" src="/content/dam/static-page/campaigns/st33ktpm/st33ktpm-certified-desktop-simple.jpg" alt="ST33KTPM certified"/> </picture> </div> <div class="paragraph-items full-width "> <div class="paragraph-title paragraph-images-background" style="background-image: url('/content/dam/static-page/campaigns/st33ktpm/st33ktpm-certified-desktop-simple.jpg');"> <div class="paragraph-dark-layer"> <h3 class="paragraph-title-web">STSAFE-TPM: FIPS 140-3 certified TPM</h3> </div> </div> <div class="paragraph-items-content add-margin-top-mobile"> <div class="paragraph-item-text left-position-item"> <h3 class="paragraph-title-mobile">STSAFE-TPM: FIPS 140-3 certified TPM</h3> <p class="paragraph-description"> <div data-use-custom-font-size="false"><p>Protect your critical information systems with ST’s certified Trusted Platform Modules (TPMs). Choose the new ST33KTPM series. FIPS 140-3 certified, these TPMs offer cryptographic asset protection to meet security and regulatory standards. They are ideal for PCs, servers, and network-connected IoT devices, and can also be used in medical, industrial, and high-assurance infrastructure equipment.</p> </div> <script src="/etc.clientlibs/st-crew/clientlibs/text-block-clientlib.min.9e6ccf1a3b3d26af2ba5d5e71ded4120.js"></script> </p> </div> <div class="paragraph-ctas "> <a href="https://newsroom.st.com/media-center/press-item.html/n4643.html?icmp=tt36023_gl_lnkon_nov2023" class="paragraph-cta-buttons  st-external-link" data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_blank" data-activitymap-text="Read the news" aria-label="Read the news"> <span>Read the news</span> </a> <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4737" class="paragraph-cta-buttons  st-external-link" data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_blank" data-activitymap-text="View the certfication" aria-label="View the certfication"> <span>View the certfication</span> </a> </div> </div> </div> </div> </div> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/stdTempl-paragraph-images/clientlib.min.ebb323e769e9d938ae951419b4992eca.css" type="text/css"> </div> <div class="stdTempl-spacing aem-GridColumn aem-GridColumn--default--12"> <div style="height: 50px; width: 100%; background-color: inherit;"> </div></div> <div class="stdTempl-paragraph-videos aem-GridColumn aem-GridColumn--default--12"> <div class="paragraph-videos-container paragraph-container-end paragraph-videos-container--small-video" name="paragraph-+-video"> <div class="paragraph-videos-content paragraph-item-gap paragraph-container-start"> <div class="paragraph-title paragraph-title-mobile-view"> <h2>First TPM with post-quantum cryptography LMS signature for firmware update</h2> </div> <div class="paragraph-item-video left-position-item paragraph-video-small"> <div class="stdTempl-video-main-container"> <div class="stdTempl-video-container"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/templates/video-player-standard-template/video-player-analytics_clientLibs.min.7344753dc33562ef54ef3e3642d97e44.css" type="text/css"> <script src="/etc.clientlibs/st-crew/components/editorial/templates/video-player-standard-template/video-player-analytics_clientLibs.min.3b7c9fb559285fa18098be5233840975.js"></script> <style type="text/css">
+        #s7video_div.s7videoviewer {
+            width: 100%;
+            height: auto;
+        }
+    </style> <script type="text/javascript" src="https://assets.st.com/s7viewers/html5/js/VideoViewer.js"></script> <div id="s7video_div"></div> <script>
+        function pauseAll(idVideo, component) {
+            console.log(component.target.id);
+            var fired = false;
+            if (!fired) {
+                let elements = $('.s7playpausebutton');
+                elements.each(function (element) {
+                    if (!elements[element].id.includes(idVideo) && elements[element].ariaLabel == 'Pause') {
+                        $('#' + elements[element].id).trigger('click');
+                    }
+                });
+                if (component.target.id?.includes('playPauseButton')) {
+                    fired = true;
+                }
+            }
+        }
+    </script> <script type="module">
+        var idVideo;
+        var initVideo = () => {
+            idVideo = 's7video_div' + ((new Date()).getTime() + Math.floor(Math.random() * 1000000)).toString();
+            document.getElementById('s7video_div').setAttribute('onclick', 'pauseAll("' + idVideo + '", event)');
+            document.getElementById('s7video_div').setAttribute('id', idVideo);
+            let caption = "";
+
+            videoPlayerUtils.generateVideo(
+                idVideo,
+                'https://assets.st.com/is/image/',   // serverurl
+                'https://assets.st.com/is/content/',  // contenturl
+                'stelectronics/in_page_full_video-2',  // config
+                'stelectronics\/st33ktpm\u002Dquantum\u002Dresistant\u002Ddual\u002Dfirmware\u002Dupdate\u002Dsolution\u002DAVS',  // posterimage
+                'https://assets.st.com/is/content',  // videoserverurl
+                'stelectronics/st33ktpm\u002Dquantum\u002Dresistant\u002Ddual\u002Dfirmware\u002Dupdate\u002Dsolution\u002DAVS',  // asset
+                caption !== null && caption !== '' ? 'stelectronics' + caption : null, //caption
+            );
+
+            const videoContainer = document.getElementById(idVideo);
+
+            if (!videoContainer) {
+                console.warn('Video container not found for ID:', idVideo);
+            }
+
+            document.addEventListener('videoInitComplete', () => {
+                handleControlBarHiding(videoContainer);
+                ensureFullscreenBehavior(idVideo);
+            });           
+
+            if (caption !== "") {
+                caption = "https://assets.st.com/is/content/stelectronics" + caption;
+            }
+
+            if (location.hostname !== 'st.com' || location.hostname !== 'www.st.com') {
+                const captionDebugInfo = {
+                    "Caption_CRX_Path": caption,
+                    "Is_Video_Found_For_Caption": `false`,
+                    "Is_Caption_Available": `false`,
+                };
+                console.table(captionDebugInfo);
+            }
+
+        };
+
+        var muteVolume = () => {
+            if (window.innerWidth < 1025) {
+                let elements = document.getElementsByClassName('s7mutablevolume');
+                for (let i = 0; i < elements.length; i++) {
+                    elements[i].style['display'] += 'none';
+                }
+            }
+        };
+
+        // added for STM-39571 to get around the full-screen problem on iPads using Chrome
+        var ensureFullscreenBehavior = (videoId) => {
+            const isIPad = /iPad/i.test(navigator.userAgent) ||
+                (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+            if (!isIPad) return;
+
+            const isChrome = /CriOS/i.test(navigator.userAgent);
+            if (!isChrome) return;
+
+            const fullscreenButton = document.getElementById(videoId + '_fullScreenButton');
+            const container = document.getElementById(videoId + '_container');
+            
+            // IMPORTANT: find video element
+            const videoElement = container.querySelector('video');
+
+            if (!fullscreenButton || !videoElement) return;
+
+            fullscreenButton.addEventListener('click', async (e) => {
+                // const isLandscape = window.innerWidth > window.innerHeight;
+                // if (!isLandscape) return;
+                
+                e.preventDefault();
+                e.stopPropagation();
+                e.stopImmediatePropagation();
+
+                const isInFullscreen = document.fullscreenElement || document.webkitFullscreenElement;
+
+                try {
+                    if (!isInFullscreen) {
+                        if (videoElement.webkitRequestFullscreen) {
+                            await videoElement.webkitRequestFullscreen();
+                        } else if (videoElement.requestFullscreen) {
+                            await videoElement.requestFullscreen();
+                        }
+                    } else {
+                        if (document.webkitExitFullscreen) {
+                            await document.webkitExitFullscreen();
+                        } else if (document.exitFullscreen) {
+                            await document.exitFullscreen();
+                        }
+                    }
+                } catch (err) {
+                    console.error('Fullscreen error:', err);
+                }
+            }, { capture: true, passive: false });
+        };
+
+        var handleControlBarHiding = (videoContainer) => {
+            const controlBar = videoContainer.querySelector('.s7controlbar');
+            if (!controlBar) {
+                console.warn('Control bar not found for video container:', idVideo);
+                return;
+            }
+            
+            let inactivityTimer;
+            let isVideoPlaying = true;
+            let mouseStatus;
+            let lastMoveTime = 0;
+            let isControlBarVisible = true;
+            let lastInteractionWasKeyboard = false;
+
+            const hasMouseSupport = window.matchMedia('(pointer: fine)').matches;
+            const fullscreenContainer = document.getElementById(idVideo + "_container");
+            const playPauseContainer = document.getElementById(idVideo + "_playPauseButton");
+            
+            controlBar.addEventListener('focusin', () => { //controlBar needs to be visible when focused through keyboard
+                controlBar.style.opacity = '1';
+                controlBar.style.transition = 'opacity 0.5s ease-out';
+                isControlBarVisible = true;
+            }); 
+
+            controlBar.addEventListener('keydown', () => {
+              lastInteractionWasKeyboard = true;
+            }, true);
+
+            ['mousedown', 'touchstart'].forEach(eventType => {
+              window.addEventListener(eventType, () => {
+                lastInteractionWasKeyboard = false;
+              }, true);
+            });
+
+            const manageControlBar = () => {
+                const fullscreenContainer = document.getElementById(idVideo + "_container");
+                const isFullscreen = fullscreenContainer && fullscreenContainer.getAttribute('mode') === 'fullscreen';
+                isVideoPlaying = playPauseContainer && playPauseContainer.getAttribute('aria-label') === 'Pause';
+                const isControlBarFocused = controlBar.contains(document.activeElement);
+                
+                clearTimeout(inactivityTimer);
+                
+                if (!isControlBarVisible) {
+                    controlBar.style.opacity = '1';
+                    controlBar.style.transition = 'opacity 0.5s ease-out';
+                    isControlBarVisible = true;
+                }
+                
+                if (!isVideoPlaying) {
+                    return;
+                }
+
+                if (isVideoPlaying) {
+                    if (isFullscreen) {
+                        inactivityTimer = setTimeout(() => {
+                            controlBar.style.opacity = '0';
+                            isControlBarVisible = false;
+                        }, 5000);
+                    } else if (lastInteractionWasKeyboard && isControlBarFocused) {
+                        console.log("Keyboard Focused");
+                    } else if (mouseStatus === 'mouseenter') {
+                    } else if (mouseStatus === 'mouseleave') {
+                        controlBar.style.opacity = '0';
+                        isControlBarVisible = false;
+                    } else {
+                        controlBar.style.opacity = '0';
+                        isControlBarVisible = false;
+                    }
+                }
+            };
+            
+            const smartMouseMove = () => {
+                const now = Date.now();
+                
+                if (now - lastMoveTime < 400) return;
+                lastMoveTime = now;
+                
+                const fullscreenContainer = document.getElementById(idVideo + "_container");
+                const isFullscreen = fullscreenContainer && fullscreenContainer.getAttribute('mode') === 'fullscreen';
+                
+                if (!isControlBarVisible || isFullscreen) {
+                    manageControlBar();
+                }
+            };
+
+            videoContainer.addEventListener('click', () => {
+                setTimeout(manageControlBar, 100);
+            });
+            
+            if(hasMouseSupport) {
+                videoContainer.addEventListener('mousemove', smartMouseMove);
+
+                videoContainer.addEventListener('mouseenter', () => {
+                    mouseStatus = 'mouseenter';
+                    manageControlBar();
+                });
+
+                videoContainer.addEventListener('mouseleave', () => {
+                    mouseStatus = 'mouseleave';
+                    manageControlBar();
+                });
+            }
+
+            document.addEventListener('fullscreenchange', manageControlBar);
+            document.addEventListener('webkitfullscreenchange', manageControlBar);
+            document.addEventListener('mozfullscreenchange', manageControlBar);
+            document.addEventListener('MSFullscreenChange', manageControlBar);
+            
+            const isFullscreen = fullscreenContainer && fullscreenContainer.getAttribute('mode') === 'fullscreen';
+            if (isFullscreen) {
+                manageControlBar();
+            }
+
+            if (videoContainer.getAttribute('mode') === 'fullscreen') {
+                manageControlBar();
+            }
+        };
+
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initVideo);
+        } else {
+            setTimeout(initVideo, 0);
+        }
+        setTimeout(muteVolume, 5000);
+    </script> </div> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/dialogs/crew-video/crew-video-clientlib.min.8670e3c597e87cf885d18c23bb3cc2e6.css" type="text/css"> </div> </div> <div class="paragraph-items padding-right "> <div class="paragraph-title"> <h2>First TPM with post-quantum cryptography LMS signature for firmware update</h2> </div> <div class="paragraph-item-text right-position-item"> <div data-use-custom-font-size="false"><p>Engineered to resist quantum attacks, the ST33KTPM includes firmware updates authenticated by LMS signature (SP800-208). This protection enables existing products to support additional post-quantum cryptographic algorithms, such as ML-KEM and ML-DSA, through field firmware upgrades.</p> <p>The ST33KTPM, a Common Criteria certified TPM, offers enhanced performance and extended memory capacity, making it suitable for both consumer and industrial markets. View certificates (<a href="https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/Certificat-ANSSI-CC-2025_10fr.pdf" class="st-external-link" target="_blank">ANSSI-CC-2025/10</a>,  <a href="https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/Certificat-ANSSI-CC-2024_38fr.pdf" class="st-external-link" target="_blank">ANSSI-CC-2024/38</a>). </p> </div> </div> <div id="paragraph-videos-" class="paragraph-ctas-v right-cta-position"> <div class="paragraph-cta-buttons-v-group"> <a href="https://www.st.com/resource/en/brochure/stsafe-brochure.pdf" class="paragraph-cta-buttons-v " data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_self" data-activitymap-text="Discover STSAFE" aria-label="Discover STSAFE"> <span>Discover STSAFE</span> </a> </div> </div> </div> </div> </div> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/stdTempl-paragraph-videos/clientlib.min.c72d271f7a9fd00019951752b1a2f67a.css" type="text/css"> </div> <div class="stdTempl-title-subtitle aem-GridColumn aem-GridColumn--default--12"> <div class="stdTemp-title text-align-" name="titles-and-subtitles"> <div class="title-container text-align- "> <h2 class="main-title" style="color:#03234b;">ST33KTPM, a standardized security solution</h2> <p class="main-subtitle" style="color:#525a63;"></p> </div> </div> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/stdTempl-title/clientlib.min.0803796687f64285269029cdf875b965.css" type="text/css"> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/stdTempl-title-subtitle/clientlib.min.81d20be91d8eb520ad097f9ca6db6014.css" type="text/css"> </div> <div class="icons-and-texts aem-GridColumn aem-GridColumn--default--12"> <div class="icons-and-texts-container" data-color-bg="icons-and-texts-bg-white" name="icon-&amp;-text"> <div class="icons-and-texts-icon-and-text icons-and-text-three "> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)"/> <img class="icons-and-texts-icon" src="/content/dam/static-page/campaigns/st33ktpm/stamp-grey-icon.svg" alt=""/> </picture> <h3 class="icons-and-text-title"> Proven &amp; standardized </h3> <div class="icons-and-text-description"> <div data-use-custom-font-size="false">TCG TPM 2.0 rev 1.59 specification, JESD-47 qualification.</div> </div> </div> <div class="icons-and-texts-icon-and-text icons-and-text-three "> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)"/> <img class="icons-and-texts-icon" src="/content/dam/static-page/campaigns/st33ktpm/security-shield-grey-icon.svg" alt=""/> </picture> <h3 class="icons-and-text-title"> Security certified </h3> <div class="icons-and-text-description"> <div data-use-custom-font-size="false">TCG, Common Criteria EAL4+ certified and compliant with FIPS 140-3 certificate. </div> </div> </div> <div class="icons-and-texts-icon-and-text icons-and-text-three "> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)"/> <img class="icons-and-texts-icon" src="/content/dam/static-page/campaigns/st33ktpm/update-grey-icon.svg" alt=""/> </picture> <h3 class="icons-and-text-title"> Firmware upgrades </h3> <div class="icons-and-text-description"> <div data-use-custom-font-size="false">Current and future TCG standards, post-quantum cryptography, and more.</div> </div> </div> </div> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/icons-and-texts/icons-and-texts-clientlib.min.ca47ad7116999a2b0074ad0d1a2eaedd.css" type="text/css"> <script src="/etc.clientlibs/st-crew/components/editorial/icons-and-texts/icons-and-texts-clientlib.min.bef438465a37a66e0b67c034d1154d8d.js"></script> </div> <div class="stdTempl-spacing aem-GridColumn aem-GridColumn--default--12"> <div style="height: 50px; width: 100%; background-color: inherit;"> </div></div> <div class="stdTempl-title-subtitle aem-GridColumn aem-GridColumn--default--12"> <div class="stdTemp-title text-align-" name="titles-and-subtitles"> <div class="title-container text-align- "> <h2 class="main-title" style="color:#03234b;">Suitable for consumer and industrial</h2> <p class="main-subtitle" style="color:#525a63;"></p> </div> </div> </div> <div class="icons-and-texts aem-GridColumn aem-GridColumn--default--12"> <div class="icons-and-texts-container" data-color-bg="icons-and-texts-bg-white" name="icon-&amp;-text"> <div class="icons-and-texts-icon-and-text icons-and-text-four"> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)"/> <img class="icons-and-texts-icon" src="/content/dam/static-page/campaigns/st33ktpm/computer-grey-icon.svg" alt=""/> </picture> <h3 class="icons-and-text-title"> Computer </h3> <div class="icons-and-text-description"> <div data-use-custom-font-size="false"></div> </div> </div> <div class="icons-and-texts-icon-and-text icons-and-text-four"> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)"/> <img class="icons-and-texts-icon" src="/content/dam/static-page/campaigns/st33ktpm/servers-grey-icon.svg" alt=""/> </picture> <h3 class="icons-and-text-title"> Server </h3> <div class="icons-and-text-description"> <div data-use-custom-font-size="false"></div> </div> </div> <div class="icons-and-texts-icon-and-text icons-and-text-four"> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)"/> <img class="icons-and-texts-icon" src="/content/dam/static-page/campaigns/st33ktpm/outdoor-camera-grey-icon.svg" alt=""/> </picture> <h3 class="icons-and-text-title"> Camera </h3> <div class="icons-and-text-description"> <div data-use-custom-font-size="false"></div> </div> </div> <div class="icons-and-texts-icon-and-text icons-and-text-four"> <picture> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)"/> <img class="icons-and-texts-icon" src="/content/dam/static-page/campaigns/st33ktpm/car-charger-grey-icon.svg" alt=""/> </picture> <h3 class="icons-and-text-title"> EV charger </h3> <div class="icons-and-text-description"> <div data-use-custom-font-size="false"></div> </div> </div> </div> </div> <div class="stdTempl-spacing aem-GridColumn aem-GridColumn--default--12"> <div style="height: 50px; width: 100%; background-color: inherit;"> </div></div> <div class="stdTempl-title-subtitle aem-GridColumn aem-GridColumn--default--12"> <div class="stdTemp-title text-align-" name="titles-and-subtitles"> <div class="title-container text-align- "> <h2 class="main-title" style="color:#03234b;">ST33KTPM series: Three products covering different needs</h2> <p class="main-subtitle" style="color:#525a63;"></p> </div> </div> </div> <div class="stdTempl-carrousel aem-GridColumn aem-GridColumn--default--12"> <div id="carousel-" data-wcm-mode="DISABLED" class="stdTempl-carrousel-container" name="carousel"> <div class="stdTempl-carrousel-content"> <div class="stdTempl-carrousel-item stdTempl-carrousel-item-slimCard"> <div class="slim-card-card-container"> <picture class="slim-card-image"> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)" srcset="/content/dam/static-page/campaigns/st33ktpm/ktpm2xspi-w-tablet.jpg"/> <img class="slim-card-image" src="/content/dam/static-page/campaigns/st33ktpm/ktpm2xspi-desktop.jpg" alt="st22ktpm2xspi"/> </picture> <div class="slim-card-container"> <p class="slim-card-subtitle"> </p> <h3 class="slim-card-title"> Computers &amp; servers </h3> <p class="slim-card-description"> SPI interface, 10-year product lifetime, -40 to 105 C°, UFQFPN32 package. </p> <div class="slim-card-ctas" id="slim-card- | "> <a href="https://www.st.com/resource/en/data_brief/st33ktpm2xspi.pdf" class="slim-card-cta slim-card-cta-yellow " data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_blank" data-activitymap-text="Download databrief" aria-label="Download databrief"> <span>Download databrief</span> </a> <a class="slim-card-cta slim-card-cta-white " data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_self"> <span></span> </a> </div> </div> </div> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/slim-cards/slim-card-clientlibs.min.27b29ed163cf7d3cbba93571e43f5bf4.css" type="text/css"> </div> <div class="stdTempl-carrousel-item stdTempl-carrousel-item-slimCard"> <div class="slim-card-card-container"> <picture class="slim-card-image"> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)" srcset="/content/dam/static-page/campaigns/st33ktpm/ktpm2x-w-tablet.jpg"/> <img class="slim-card-image" src="/content/dam/static-page/campaigns/st33ktpm/ktpm2x-w-desktop.jpg" alt="st33ktpm2x"/> </picture> <div class="slim-card-container"> <p class="slim-card-subtitle"> </p> <h3 class="slim-card-title"> Embedded systems​ </h3> <p class="slim-card-description"> SPI or I2C interface, 10-year product lifetime, ​ -40 to 105 C°, UFQFPN32 package. </p> <div class="slim-card-ctas" id="slim-card- | "> <a href="https://www.st.com/resource/en/data_brief/st33ktpm2x.pdf" class="slim-card-cta slim-card-cta-yellow " data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_blank" data-activitymap-text="Download databrief" aria-label="Download databrief"> <span>Download databrief</span> </a> <a class="slim-card-cta slim-card-cta-white " data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_self"> <span></span> </a> </div> </div> </div> </div> <div class="stdTempl-carrousel-item stdTempl-carrousel-item-slimCard"> <div class="slim-card-card-container"> <picture class="slim-card-image"> <source media="(max-width: 640px)"/> <source media="(min-width: 641px) and (max-width: 1025px)" srcset="/content/dam/static-page/campaigns/st33ktpm/ktpm2i-w-tablet.jpg"/> <img class="slim-card-image" src="/content/dam/static-page/campaigns/st33ktpm/ktpm2i-w-desktop.jpg" alt="st33tpm2i"/> </picture> <div class="slim-card-container"> <p class="slim-card-subtitle"> </p> <h3 class="slim-card-title"> Industrial systems </h3> <p class="slim-card-description"> SPI or I2C interface, 20-year product lifetime, -40 to 105 C°, UFQFPN32 WF or​ WLCSP24 package. </p> <div class="slim-card-ctas" id="slim-card- | "> <a href="https://www.st.com/resource/en/data_brief/st33ktpm2i.pdf" class="slim-card-cta slim-card-cta-yellow " data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_blank" data-activitymap-text="Download databrief" aria-label="Download databrief"> <span>Download databrief</span> </a> <a class="slim-card-cta slim-card-cta-white " data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_self"> <span></span> </a> </div> </div> </div> </div> </div> <!-- SCROLL CONTROL --> <!-- DOTS --> <div class="stdTempl-carrousel-controls"> <div class="stdTempl-carrousel-control-left" onclick="stdCarrousel.scrollLeft(event)" tabindex="0" role="button" aria-label="Scroll Left"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"> <g clip-path="url(#ytq8zx55da)"> <path d="M7.828 11H20v2H7.828l5.364 5.364-1.414 1.414L4 12l7.778-7.778 1.414 1.414L7.828 11z" fill="#A6ADB5"/> </g> <defs> <clipPath id="ytq8zx55da"> <path fill="#fff" d="M0 0h24v24H0z"/> </clipPath> </defs> </svg> </div> <div class="stdTempl-carrousel-control-right" onclick="stdCarrousel.scrollRight(event)" tabindex="0" role="button" aria-label="Scroll Right"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"> <g clip-path="url(#bpgygw7g7a)"> <path d="m16.172 11-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2h12.172z" fill="#03234B"/> </g> <defs> <clipPath id="bpgygw7g7a"> <path fill="#fff" d="M0 0h24v24H0z"/> </clipPath> </defs> </svg> </div> </div> </div> <!-- PLACEHOLDER --> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/stdTempl-carrousel/clientlibs.min.66b92eb194264996beea7cac24928744.css" type="text/css"> <script src="/etc.clientlibs/st-crew/components/editorial/stdTempl-carrousel/clientlibs.min.d31f1749ffe466b77f9e451c43fad33d.js"></script> </div> <div class="stdTempl-spacing aem-GridColumn aem-GridColumn--default--12"> <div style="height: 50px; width: 100%; background-color: inherit;"> </div></div> <div class="stdTempl-title-subtitle aem-GridColumn aem-GridColumn--default--12"> <div class="stdTemp-title text-align-" name="titles-and-subtitles"> <div class="title-container text-align- "> <h2 class="main-title" style="color:#03234b;">Get your TPM evaluation board</h2> <p class="main-subtitle" style="color:#525a63;">Enjoy flat rate shipping from Nov 4-10. No code needed!</p> </div> </div> </div> <div class="stdTempl-paragraph-images aem-GridColumn aem-GridColumn--default--12"> <style>
+    .paragraph-images-background {
+        background-image: url('/content/dam/static-page/campaigns/st33ktpm/stpm4raspiv21-desktop.jpg');
+    }
+
+    @media(max-width: 640px){
+        .paragraph-images-background {
+            background-image: url('/content/dam/static-page/campaigns/st33ktpm/stpm4raspiv21-mobile.jpg');
+        }
+    }
+    @media screen and (min-width: 641px) and (max-width: 1024px){
+        .paragraph-images-background {
+            background-image: url('/content/dam/static-page/campaigns/st33ktpm/stpm4raspiv21-tablet.jpg');
+        }
+    }
+</style> <div class="paragraph-images-container paragraph-container-end paragraph-images-container--small-image" name="paragraph-+-images"> <div class="paragraph-images-content paragraph-item-gap align-start"> <div class="paragraph-item-image paragraph-image-small"> <picture> <source media="(max-width: 640px)" srcset="/content/dam/static-page/campaigns/st33ktpm/stpm4raspiv21-mobile.jpg"/> <source media="(min-width: 641px) and (max-width: 1025px)" srcset="/content/dam/static-page/campaigns/st33ktpm/stpm4raspiv21-tablet.jpg"/> <img class="demos-image-cards-image" src="/content/dam/static-page/campaigns/st33ktpm/stpm4raspiv21-desktop.jpg" alt="stpm4raspiv21"/> </picture> </div> <div class="paragraph-items full-width "> <div class="paragraph-title right-position-title paragraph-images-background" style="background-image: url('/content/dam/static-page/campaigns/st33ktpm/stpm4raspiv21-mobile.jpg');"> <div class="paragraph-dark-layer"> <h3 class="paragraph-title-web">STPM4RasPIV21</h3> </div> </div> <div class="paragraph-items-content add-margin-top-mobile"> <div class="paragraph-item-text right-position-item"> <h3 class="paragraph-title-mobile">STPM4RasPIV21</h3> <p class="paragraph-description"> <div data-use-custom-font-size="false"><ul> <li>Connector compatible with Raspberry Pi® and STM32MPx-DK</li> <li>I²C or SPI interface configurable and TPM reset button </li> <li>Male connector to ease probing and other extension board connections</li> </ul> </div> </p> </div> <div class="paragraph-ctas right-cta-position"> <a href="https://estore.st.com/en/sc-ktpm-raspikg9-cpn.html" class="paragraph-cta-buttons  st-external-link" data-cta-type="buyDirect" onclick="s_objectID=this.dataset['activitymapText'];" target="_blank" data-activitymap-text="Order now" aria-label="Order now"> <span>Order now</span> </a> </div> </div> </div> </div> </div> </div> <div class="stdTempl-commercialBanner aem-GridColumn aem-GridColumn--default--12"> <div class="stdTemp-commercialBanner" name="commercial-banner" style="position: relative;" id="commercial-banner-"> <div class="commercialBanner-container desktop" style="background-image:url(/content/dam/static-page/campaigns/stm32c0-strickeback-cost/laptop-desktop-v3.jpg);"> <div class="commercialBanner-container tablet" style="background-image:url(/content/dam/static-page/campaigns/stm32c0-strickeback-cost/laptop-desktop-v3.jpg);"> <div class="commercialBanner-container mobile" style="background-image:url(/content/dam/static-page/campaigns/stm32c0-strickeback-cost/laptop-desktop-v3.jpg); box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, calc(50 / 100));"> <div class="content-container"> <h2 class="video-title stdTempl-commercialWhiteText">Take the next step</h2> <div data-use-custom-font-size="false"><p>    Upgrade your security game.</p> </div> <div class="stdTemp-cta" id="commercial-banner-cta-"> <a href="https://github.com/STMicroelectronics/STSAFE-TPM?icmp=tt36023_gl_lnkon_nov2023" class="stdTemp-banner-link  st-external-link" data-cta-type="baseCTA" onclick="s_objectID=this.dataset[&#39;activitymapText&#39;];" target="_blank" data-activitymap-text="Learn more" aria-label="Learn more"> <span>Learn more</span> </a> </div> </div> </div> </div> </div> </div> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/stdTempl-commercialBanner/clientlib.min.be40d6adb884bec2955803b177155a51.css" type="text/css"> </div> </div> </div> </div> </div> </main> <link rel="stylesheet" href="/etc.clientlibs/st-crew/components/editorial/event-footer/event-footer_style.min.50e56645e4a03635a5df910d29b60576.css" type="text/css"> <footer class="event-footer"> <div class="event-footer__content"> <div class="event-footer__logo"> <img src="/content/dam/st-crew/st-logo-blue.svg" alt="ST Logo"/> </div> <div class="event-footer__content__text"> <p class="event-footer__content__text__p">All rights reserved © 2026 STMicroelectronics |&nbsp;</p> <p class="event-footer__content__text__p--mobile">All rights reserved © 2026 STMicroelectronics</p> <div class="event-footer__content__links" id="footer"> <a href="/content/st_com/en/common/terms-of-use.html" data-activitymap-text="Footer: Terms of use" target="_blank">Terms of use</a> <div aria-hidden="true" class="event-footer__content__links__separator">|</div><a href="/content/ccc/resource/legal/legal_agreement/sales_agreement/49/05/8c/68/a0/35/4a/6e/ST%20Terms%20and%20Conditions%20of%20Sales.pdf/files/ST%20Terms%20and%20Conditions%20of%20Sales.pdf/_jcr_content/translations/en.ST%20Terms%20and%20Conditions%20of%20Sales.pdf" data-activitymap-text="footer: Sales Terms &amp; Conditions" target="_blank">Sales Terms &amp; Conditions</a> <div aria-hidden="true" class="event-footer__content__links__separator">|</div><a href="/content/st_com/en/about/st_company_information/stmicroelectronics-trademark-list.html" data-activitymap-text="footer: Trademarks" target="_blank">Trademarks</a> <div aria-hidden="true" class="event-footer__content__links__separator">|</div><a href="/content/st_com/en/common/privacy-portal.html" data-activitymap-text="footer: Privacy Policy" target="_blank">Privacy Portal</a> <div aria-hidden="true" class="event-footer__content__links__separator">|</div><a onclick="window.Optanon.ToggleInfoDisplay()" onkeydown="if(event.key === 'Enter' || event.key === ' '){ event.preventDefault(); window.Optanon.ToggleInfoDisplay() }" data-activitymap-text="footer: Cookie Policy" target="_blank" role="button" tabindex="0" aria-haspopup="dialog">Manage Cookies</a> </div> </div> </div> </footer> </div> </div> <div id="videoModal" class="reveal-modal large st-modal st-modal--video" data-reveal="" style="opacity: 1;"> <div id="i18n-videojs-terms" style="display: none;" data-i18n-videojs-play="Play" data-i18n-videojs-pause="Pause" data-i18n-videojs-current-time="Current Time" data-i18n-videojs-duration-time="Duration Time" data-i18n-videojs-remaining-time="Remaining Time" data-i18n-videojs-stream-type="Stream Type" data-i18n-videojs-live="LIVE" data-i18n-videojs-loaded="Loaded" data-i18n-videojs-progress="Progress" data-i18n-videojs-fullscreen="Fullscreen" data-i18n-videojs-non-fullscreen="Non-Fullscreen" data-i18n-videojs-mute="Mute" data-i18n-videojs-unmuted="Unmuted" data-i18n-videojs-playback-rate="Playback Rate" data-i18n-videojs-subtitles="Subtitles" data-i18n-videojs-subtitles-off="subtitles off" data-i18n-videojs-captions="Captions" data-i18n-videojs-captions-off="captions off" data-i18n-videojs-chapters="Chapters" data-i18n-videojs-aborted-error="The video could not be loaded, either because the server or network failed or because the format is not supported." data-i18n-videojs-network-error="The video could not be loaded, either because the server or network failed or because the format is not supported." data-i18n-videojs-format-error="The video could not be loaded, either because the server or network failed or because the format is not supported." data-i18n-videojs-browser-error="The video could not be loaded, either because the server or network failed or because the format is not supported." data-i18n-videojs-compatible-error="The video could not be loaded, either because the server or network failed or because the format is not supported."></div> <div class="st-modal--inside"> <span class="close-reveal-modal st-modal__close"></span> <div class="flex-video widescreen st-modal__video" style="display: block;"></div> <p style="display: flex; justify-content: center; align-items: center;" id="videoModalTitle" class="st-modal__headline"></p> <a id="videoModalLink" href="" class="st-button st-button--primary"><span id="videoModalCta"></span><svg class="st-button__icon st-button__icon--right"><use xlink:href="#icon-arrow-thin"></use></svg></a> </div> </div> <div class="modal fade st-modal" id="oldBrowserModal" tabindex="-1" role="dialog" aria-labelledby="oldBrowserModalLabel" aria-hidden="true"> <div class="modal-dialog"> <div class="modal-content"> <a class="st-modal__close st-modal__close--content" href="#" data-dismiss="modal" aria-label="Close"> <svg class="st-svg st-svg--close"> <use xlink:href="#icon-close"></use> </svg> </a> <div class="st-browser-warning"> <div class="st-browser-warning--left"> <div class="row st-row"> <p class="st-h3"> <span class="hidden-for-small-down"> Sorry! </span> Your browser is out-of-date </p> </div> <p class="st-font-size--s"> This browser is out of date and not supported by st.com.<br/> As a result, you may be unable to access certain features.<br/> Consider that modern browsers:<br/> </p> <ul class="st-list"> <li> are more secure and protect better during navigation </li> <li> are faster </li> <li> are more compatible with newer technologies </li> <li> provide a better experience and features </li> </ul> <div class="st-checkbox"> <input type="checkbox" name="checkbox-choice" id="disableBrowserWarning" value="choice-1" aria-invalid="false"/> <label for="disableBrowserWarning">Don&#39;t show this message again</label> <div class="st-browser-warning__buttons"> <button id="continueBrowsing" class="st-button st-button--secondary">I got it</button> </div> </div> <div class="st-browser-warning-border"></div> </div> <div class="st-browser-warning--right"> <p class="st-font-size--s st-font--bold">So why not taking the opportunity to update your browser and see this site correctly?</p> <div class="st-browser-warning__buttons"> <a href="https://www.google.com/chrome/" target="_blank" class="st-button st-button--primary st-external-link"><span>Google Chrome</span> <svg class="st-button__icon st-button__icon--right"> <use xlink:href="#icon-arrow-thin"></use> </svg> </a> <a href="https://www.mozilla.com/firefox/" target="_blank" class="st-button st-button--primary st-external-link"><span>Mozilla Firefox</span> <svg class="st-button__icon st-button__icon--right"> <use xlink:href="#icon-arrow-thin"></use> </svg> </a> </div> </div> </div> </div> </div> </div> <div class="st-main__overlay"></div> <script src="/etc/clientlibs/st-crew.min.d4ffb17731a0fd996f1412c81e7817e0.js"></script> <script src="/etc/clientlibs/st-crew-stdtempl.min.6be746aa77b415fb0cb61735a485fb5a.js"></script> <script type="text/javascript">
+    if (typeof _satellite != 'undefined') {
+        _satellite.pageBottomFired = true;
+    }
+    if (window.stBundleTimestamp) {
+        $(window).on('blocked.scripts.enabled', function () {
+            callPageBottom();
+        });
+    } else {
+        callPageBottom();
+    }
+
+    function callPageBottom() {
+        try {
+            _satellite.pageBottom();
+        } catch (err) {
+            console.warn("satellite variable is undefined, DTM script is not included");
+        }
+    }
+</script> <script type="text/javascript" nonce="337d3489e84e32c8950808645c6f7c62" src="/YyWkfchE_1janLK85Aem/ku7LrNmczfG0LQ/SGNYRA/RXR7Egt/DemgB"></script></body> </html>
